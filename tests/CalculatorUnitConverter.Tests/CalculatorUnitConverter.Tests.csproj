@@ -23,6 +23,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\CalculatorUnitConverter.Core\CalculatorUnitConverter.Core.csproj" />
+    <ProjectReference Include="..\..\src\CalculatorUnitConverter.App\CalculatorUnitConverter.App.csproj" />
   </ItemGroup>
 
 </Project>
